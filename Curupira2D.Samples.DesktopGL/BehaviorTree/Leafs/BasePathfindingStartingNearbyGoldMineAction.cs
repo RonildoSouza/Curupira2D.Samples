@@ -46,13 +46,13 @@ namespace Curupira2D.Samples.DesktopGL.BehaviorTree.Leafs
             // Find path with A* algorithm
             var pointObject = _map.Get<ObjectLayer>("object-positions").Get<PointObject>(pointObjectName);
 
-            var start = blackboard.Get<Vector2>("NearbyGoldMineLastPath").Vector2ToGridGraphPoint(_map, scene);
-            var goal = pointObject.ToVector2(_map).Vector2ToGridGraphPoint(_map, scene);
+            var start = blackboard.Get<Vector2>("NearbyGoldMineLastPath").Vector2ToGridGraphPoint(_map);
+            var goal = pointObject.ToVector2(_map).Vector2ToGridGraphPoint(_map);
             var path = AStarPathfinder.FindPath(_gridGraph, start, goal);
 
             Debug.WriteLine(_gridGraph.GetDebugPathfinder(start, goal, path, true));
 
-            blackboard.Set(bbPathfindKey, path.Edges.Select(_ => _.GridGraphPointToPositionScene(_map, scene)));
+            blackboard.Set(bbPathfindKey, path.Edges.Select(_ => _.GridGraphPointToPositionScene(_map)));
 
             return Success();
         }

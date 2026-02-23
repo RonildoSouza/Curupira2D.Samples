@@ -54,8 +54,8 @@ namespace Curupira2D.Samples.DesktopGL.BehaviorTree.Leafs
             }
 
             // Find path with A* algorithm
-            var start = scene.GetEntity("miner").Position.Vector2ToGridGraphPoint(_map, scene);
-            var goal = goldMineEntities[0].Position.Vector2ToGridGraphPoint(_map, scene);
+            var start = scene.GetEntity("miner").Position.Vector2ToGridGraphPoint(_map);
+            var goal = goldMineEntities[0].Position.Vector2ToGridGraphPoint(_map);
             var path = AStarPathfinder.FindPath(_gridGraph, start, goal);
 
             Debug.WriteLine(_gridGraph.GetDebugPathfinder(start, goal, path, true));
@@ -65,7 +65,7 @@ namespace Curupira2D.Samples.DesktopGL.BehaviorTree.Leafs
             {
                 scene.GetEntity("miner").Position
             };
-            nearbyGoldMinePath.AddRange(path.Edges.Select(_ => _.GridGraphPointToPositionScene(_map, scene)));
+            nearbyGoldMinePath.AddRange(path.Edges.Select(_ => _.GridGraphPointToPositionScene(_map)));
 
             blackboard.Set("NearbyGoldMineLastPath", nearbyGoldMinePath.LastOrDefault());
 
