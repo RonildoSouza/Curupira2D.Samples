@@ -44,7 +44,7 @@ public class Builder : ContentBuilder
         {
             contentCollection.Include<WildcardRule>("DesktopGL/*", (outputPath) => outputPath.Replace("DesktopGL/", ""));
             contentCollection.IncludeCopy<WildcardRule>("DesktopGL/UI/*", (outputPath) => outputPath.Replace("DesktopGL/", ""));
-            contentCollection.IncludeCopy<WildcardRule>("*.tmx", (outputPath) => outputPath.Replace("DesktopGL/", ""));
+            contentCollection.IncludeCopy<WildcardRule>("*.tmx|*.txt|*.md", (outputPath) => outputPath.Replace("DesktopGL/", ""));
         }
 
         return contentCollection;

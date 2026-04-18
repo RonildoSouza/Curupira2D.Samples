@@ -23,11 +23,11 @@
 	  </AndroidAsset>
 	</ItemGroup>
 	<ItemGroup>
-		<PackageReference Include="MonoGame.Framework.Android" Version="3.8.5-preview.3" />
-		<PackageReference Include="Myra" Version="1.5.10" />
+		<PackageReference Include="MonoGame.Framework.Android" Version="3.8.5-preview.4" />
+		<PackageReference Include="Myra" Version="1.5.11" />
 	</ItemGroup>
 	<ItemGroup>
-		<ProjectReference Include="..\Curupira2D\src\Curupira2D\Curupira2D.csproj" />
+	  <ProjectReference Include="..\..\Curupira2D\src\Curupira2D\Curupira2D.csproj" />
 	</ItemGroup>
 	<Target Name="BuildContent" BeforeTargets="Build">
 		<PropertyGroup>
