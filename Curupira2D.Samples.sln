@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
-VisualStudioVersion = 18.3.11512.155 d18.3
+VisualStudioVersion = 18.0.11217.181
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "WebSocket", "WebSocket", "{7311327C-472B-413D-9ACF-5DEA84333700}"
 EndProject
@@ -20,6 +20,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Curupira2D.Samples.Android", "Curupira2D.Samples.Android\Curupira2D.Samples.Android.csproj", "{CDF799D9-E4A6-433A-165F-1D5FA79FA50C}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Curupira2D", "Curupira2D", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Curupira2D.Samples.ContentBuilder", "Curupira2D.Samples.ContentBuilder\Curupira2D.Samples.ContentBuilder.csproj", "{4F63B57C-0EDC-1922-082D-D1DE6B1A3C21}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Curupira2D", "..\Curupira2D\src\Curupira2D\Curupira2D.csproj", "{E8AF9EA1-696A-D265-5F41-7718A53964E9}"
 EndProject
@@ -51,6 +53,10 @@ Global
 		{CDF799D9-E4A6-433A-165F-1D5FA79FA50C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{CDF799D9-E4A6-433A-165F-1D5FA79FA50C}.Release|Any CPU.Build.0 = Release|Any CPU
 		{CDF799D9-E4A6-433A-165F-1D5FA79FA50C}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{4F63B57C-0EDC-1922-082D-D1DE6B1A3C21}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F63B57C-0EDC-1922-082D-D1DE6B1A3C21}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F63B57C-0EDC-1922-082D-D1DE6B1A3C21}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F63B57C-0EDC-1922-082D-D1DE6B1A3C21}.Release|Any CPU.Build.0 = Release|Any CPU
 		{E8AF9EA1-696A-D265-5F41-7718A53964E9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{E8AF9EA1-696A-D265-5F41-7718A53964E9}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{E8AF9EA1-696A-D265-5F41-7718A53964E9}.Release|Any CPU.ActiveCfg = Release|Any CPU
