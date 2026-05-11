@@ -27,14 +27,13 @@ namespace Curupira2D.Samples.Android.Scenes
                 {
                     BackgroundTexture = joystickBackgroundTexture,
                     HandleTexture = joystickHandleTexture,
-                    InvertY_Axis = true,
                     HandleSize = JoystickHandleSize.Large
                 });
 
             AddGameComponent(_touchJoystickComponent);
 
             var playerTexture = new Texture2D(GameCore.GraphicsDevice, 1, 1);
-            playerTexture.SetData(new Color[] { Color.DodgerBlue });
+            playerTexture.SetData([Color.DodgerBlue]);
 
             _playerEntity = CreateEntity("player", ScreenCenter)
                 .AddComponent(new SpriteComponent(texture: playerTexture, scale: new Vector2(200f)));

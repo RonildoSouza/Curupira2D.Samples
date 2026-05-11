@@ -84,8 +84,8 @@ namespace Curupira2D.Samples.Android.Scenes
             if (_touchJoystickComponent.Direction.Y != 0)
             {
                 _bodyComponent.ApplyLinearImpulse(new Vector2(
-                    _touchJoystickComponent.Direction.Y * linearImpulse * rotationToVector.X,
-                    -(_touchJoystickComponent.Direction.Y * linearImpulse * rotationToVector.Y)));
+                    -(_touchJoystickComponent.Direction.Y * linearImpulse * rotationToVector.X),
+                    _touchJoystickComponent.Direction.Y * linearImpulse * rotationToVector.Y));
             }
             else
             {
