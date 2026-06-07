@@ -4,7 +4,6 @@ using Microsoft.Xna.Framework.Graphics;
 using Myra;
 using Myra.Graphics2D.TextureAtlases;
 using Myra.Graphics2D.UI;
-using System;
 
 namespace Curupira2D.Samples.Android.Scenes
 {
@@ -51,7 +50,7 @@ namespace Curupira2D.Samples.Android.Scenes
             base.Dispose();
         }
 
-        Button BuildMenuItem(string text, EventHandler click, string imagePath)
+        Button BuildMenuItem(string text, Myra.Events.MyraEventHandler click, string imagePath)
         {
             var heightItem = (int)(ScreenHeight / 3.5f);
 
