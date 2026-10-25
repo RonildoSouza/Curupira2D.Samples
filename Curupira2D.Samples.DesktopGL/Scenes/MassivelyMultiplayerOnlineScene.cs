@@ -1,17 +1,18 @@
-﻿using Curupira2D.Samples.DesktopGL.Systems.MassivelyMultiplayerOnline;
-using Curupira2D.Samples.DesktopGL.Common.Scenes;
+﻿using Curupira2D.Samples.DesktopGL.Common.Scenes;
+using Curupira2D.Samples.DesktopGL.Systems.MassivelyMultiplayerOnline;
+using System.Threading.Tasks;
 using WebSocketClient;
 
 namespace Curupira2D.Samples.DesktopGL.Scenes
 {
     class MassivelyMultiplayerOnlineScene : SceneBase
     {
-        internal string WSChannel => $"room_{nameof(MassivelyMultiplayerOnlineScene)}_001";
+        internal const string WS_CHANNEL = $"ROOM_{nameof(MassivelyMultiplayerOnlineScene)}_001";
         internal WSClient WSClient { get; private set; }
 
         public MassivelyMultiplayerOnlineScene()
         {
-            WSClient = new WSClient(WSChannel);
+            WSClient = new WSClient(WS_CHANNEL);
         }
 
         public override void LoadContent()
@@ -29,9 +30,9 @@ namespace Curupira2D.Samples.DesktopGL.Scenes
         public override void UnloadContent()
         {
             base.UnloadContent();
-            WSClient.DisposeAsync().ConfigureAwait(true);
+            Task.Factory.StartNew(async () => await WSClient.DisposeAsync().ConfigureAwait(true));
         }
 
-        internal void WSSendMessage(string message) => WSClient?.Send(new Message(WSChannel, message));
+        internal void WSSendMessage(string message) => WSClient?.Send(new Message(WS_CHANNEL, message));
     }
 }
